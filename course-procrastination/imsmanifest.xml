@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="procrastination-course-2004" version="1.0"
+  xmlns="http://www.imsglobal.org/xsd/imscp_v1p1"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3"
+  xmlns:adlseq="http://www.adlnet.org/xsd/adlseq_v1p3"
+  xmlns:adlnav="http://www.adlnet.org/xsd/adlnav_v1p3"
+  xmlns:imsss="http://www.imsglobal.org/xsd/imsss"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsglobal.org/xsd/imscp_v1p1 imscp_v1p1.xsd http://www.adlnet.org/xsd/adlcp_v1p3 adlcp_v1p3.xsd http://www.adlnet.org/xsd/adlseq_v1p3 adlseq_v1p3.xsd http://www.adlnet.org/xsd/adlnav_v1p3 adlnav_v1p3.xsd http://www.imsglobal.org/xsd/imsss imsss_v1p0.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>2004 4th Edition</schemaversion>
+  </metadata>
+  <organizations default="org1">
+    <organization identifier="org1">
+      <title>Как победить прокрастинацию</title>
+      <item identifier="item1" identifierref="res1" isvisible="true">
+        <title>Как победить прокрастинацию</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="res1" type="webcontent" adlcp:scormType="sco" href="index.html">
+      <file href="assets/audio/bgm_fight.mp3"/>
+      <file href="assets/audio/bgm_final.mp3"/>
+      <file href="assets/audio/bgm_intro.mp3"/>
+      <file href="assets/audio/bgm_lesson.mp3"/>
+      <file href="assets/audio/bgm_menu.mp3"/>
+      <file href="assets/audio/bgm_room.mp3"/>
+      <file href="assets/audio/sfx_blip.mp3"/>
+      <file href="assets/audio/sfx_click.mp3"/>
+      <file href="assets/audio/sfx_fight.mp3"/>
+      <file href="assets/audio/sfx_freeze.mp3"/>
+      <file href="assets/audio/sfx_menu.mp3"/>
+      <file href="assets/audio/sfx_steps.mp3"/>
+      <file href="assets/audio/sfx_win.mp3"/>
+      <file href="assets/css/style.css"/>
+      <file href="assets/fonts/inter-400.woff"/>
+      <file href="assets/fonts/inter-600.woff"/>
+      <file href="assets/fonts/inter-700.woff"/>
+      <file href="assets/fonts/montserrat-800.woff"/>
+      <file href="assets/fonts/montserrat-900.woff"/>
+      <file href="assets/fonts/unifont.woff"/>
+      <file href="assets/img/arena.webp"/>
+      <file href="assets/img/arena_dim.webp"/>
+      <file href="assets/img/artur_laugh.webp"/>
+      <file href="assets/img/artur_scared.webp"/>
+      <file href="assets/img/artur_shock.webp"/>
+      <file href="assets/img/artur_shout.webp"/>
+      <file href="assets/img/artur_sprite.webp"/>
+      <file href="assets/img/bg_desk.webp"/>
+      <file href="assets/img/bg_desk_popup.webp"/>
+      <file href="assets/img/bg_forest.webp"/>
+      <file href="assets/img/bg_room.webp"/>
+      <file href="assets/img/bg_sky.webp"/>
+      <file href="assets/img/bg_tv.webp"/>
+      <file href="assets/img/blob.webp"/>
+      <file href="assets/img/brain.webp"/>
+      <file href="assets/img/brand1.webp"/>
+      <file href="assets/img/brand2.webp"/>
+      <file href="assets/img/brand3.webp"/>
+      <file href="assets/img/brand4.webp"/>
+      <file href="assets/img/capy.webp"/>
+      <file href="assets/img/cat.webp"/>
+      <file href="assets/img/cleaning.webp"/>
+      <file href="assets/img/doge.webp"/>
+      <file href="assets/img/emoji_scared.webp"/>
+      <file href="assets/img/emoji_sleep.webp"/>
+      <file href="assets/img/fight.webp"/>
+      <file href="assets/img/forest_fg.webp"/>
+      <file href="assets/img/fox.webp"/>
+      <file href="assets/img/hand.webp"/>
+      <file href="assets/img/heads.webp"/>
+      <file href="assets/img/hikki_face.webp"/>
+      <file href="assets/img/hikki_happy.webp"/>
+      <file href="assets/img/hikki_laugh.webp"/>
+      <file href="assets/img/hikki_lol.webp"/>
+      <file href="assets/img/hikki_pixel.webp"/>
+      <file href="assets/img/hikki_sad.webp"/>
+      <file href="assets/img/hikki_smile.webp"/>
+      <file href="assets/img/hikki_worried.webp"/>
+      <file href="assets/img/kitten.webp"/>
+      <file href="assets/img/logo_club.webp"/>
+      <file href="assets/img/logo_samokat.webp"/>
+      <file href="assets/img/meme_face.webp"/>
+      <file href="assets/img/monster.webp"/>
+      <file href="assets/img/monster_dark.webp"/>
+      <file href="assets/img/monster_fight.webp"/>
+      <file href="assets/img/monster_hit.webp"/>
+      <file href="assets/img/netflix.webp"/>
+      <file href="assets/img/nose.webp"/>
+      <file href="assets/img/old_men.webp"/>
+      <file href="assets/img/perfect_kill.webp"/>
+      <file href="assets/img/phone.webp"/>
+      <file href="assets/img/rainbow.webp"/>
+      <file href="assets/img/rip.webp"/>
+      <file href="assets/img/shiba.webp"/>
+      <file href="assets/img/silhouette.webp"/>
+      <file href="assets/img/smileys.webp"/>
+      <file href="assets/img/think.webp"/>
+      <file href="assets/img/this_is_fine.webp"/>
+      <file href="assets/img/thumb_lesson1.webp"/>
+      <file href="assets/img/thumb_lesson2.webp"/>
+      <file href="assets/img/thumb_lesson3.webp"/>
+      <file href="assets/img/tubbies.webp"/>
+      <file href="assets/img/vs.webp"/>
+      <file href="assets/js/fx.js"/>
+      <file href="assets/js/player.js"/>
+      <file href="assets/js/scenes.js"/>
+      <file href="assets/js/scorm.js"/>
+      <file href="assets/video/intro.mp4"/>
+      <file href="assets/video/poster.jpg"/>
+      <file href="index.html"/>
+    </resource>
+  </resources>
+</manifest>
